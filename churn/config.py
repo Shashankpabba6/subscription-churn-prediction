@@ -22,7 +22,7 @@ CATEGORICAL = ["plan", "billing_cycle", "payment_method", "region", "channel"]
 NUMERIC = [
     "tenure_months", "monthly_fee", "sessions_last_month", "sessions_3m_avg", "usage_trend",
     "minutes_last_month", "minutes_3m_avg", "active_days_last_month", "days_since_last_active",
-    "tickets_90d", "payment_failures_90d", "had_price_increase", "on_discount", "devices",
+    "tickets_90d", "payment_failures_90d", "had_price_increase", "on_discount", "devices", "renewal_due",
 ]
 FEATURES = NUMERIC + CATEGORICAL
 TARGET = "churned_next_month"

@@ -22,14 +22,15 @@ READABLE = {
     "payment_failures_90d": "failed payments",
     "had_price_increase": "recent price increase",
     "tenure_months": "new customer",
-    "billing_cycle": "billing cycle",
-    "plan": "plan",
+    "billing_cycle": "monthly billing",
+    "plan": "plan tier",
     "monthly_fee": "price paid",
     "on_discount": "discount status",
     "payment_method": "payment method",
     "channel": "acquisition channel",
     "region": "region",
     "devices": "number of devices",
+    "renewal_due": "annual plan up for renewal",
 }
 
 

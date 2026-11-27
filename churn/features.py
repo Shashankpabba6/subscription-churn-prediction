@@ -50,6 +50,8 @@ def build_snapshots(customers: pd.DataFrame, activity: pd.DataFrame, churn: pd.D
     snap = pd.PeriodIndex(f.snapshot_month, freq="M")
     signup = pd.PeriodIndex(f.signup_month, freq="M")
     f["tenure_months"] = (snap.year - signup.year) * 12 + (snap.month - signup.month)
+    # annual plans can only be cancelled when they come up for renewal
+    f["renewal_due"] = ((f.billing_cycle == "annual") & (f.tenure_months % 12 == 11)).astype(int)
 
     nxt = (snap + 1).astype(str)
     churn_key = set(zip(churn.customer_id, churn.churn_month))
