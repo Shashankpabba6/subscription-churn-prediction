@@ -1,0 +1,21 @@
+{
+  "customer_id": "U0000042",
+  "tenure_months": 3,
+  "monthly_fee": 7.99,
+  "sessions_last_month": 1,
+  "sessions_3m_avg": 14.0,
+  "minutes_last_month": 20.0,
+  "minutes_3m_avg": 450.0,
+  "active_days_last_month": 1,
+  "days_since_last_active": 27,
+  "tickets_90d": 2,
+  "payment_failures_90d": 1,
+  "had_price_increase": 0,
+  "on_discount": 0,
+  "devices": 1,
+  "plan": "basic",
+  "billing_cycle": "monthly",
+  "payment_method": "gift_card",
+  "region": "india",
+  "channel": "paid_social"
+}
