@@ -1,0 +1,26 @@
+services:
+  # generates data, trains + calibrates the model, writes artifacts and the report
+  train:
+    build: .
+    image: churn-model:latest
+    command: ["python", "-m", "churn.train"]
+    volumes:
+      - ./data:/app/data
+      - ./artifacts:/app/artifacts
+      - ./reports:/app/reports
+
+  api:
+    image: churn-model:latest
+    depends_on:
+      train:
+        condition: service_completed_successfully
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+    restart: unless-stopped
+
+  tests:
+    image: churn-model:latest
+    command: ["python", "-m", "pytest", "-q", "-p", "no:cacheprovider"]
+    profiles: ["tools"]
